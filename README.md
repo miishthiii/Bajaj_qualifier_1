@@ -41,16 +41,16 @@ npm start
 npm run dev
 ```
 
-## Deployment (Render)
+## Deployment (Vercel)
 
 1. Push code to a **public** GitHub repository
-2. Go to [render.com](https://render.com) → New Web Service
-3. Connect your GitHub repo
-4. Set:
-   - **Build Command:** `npm install`
-   - **Start Command:** `npm start`
-5. Add environment variables: `GROQ_API_KEY`, `OFFICIAL_EMAIL`
-6. Deploy and copy the public URL
+2. Go to [vercel.com](https://vercel.com) → Log in with GitHub
+3. Click **Add New → Project** → Import your repo
+4. Add environment variables:
+   - `GROQ_API_KEY` = your Groq API key
+   - `OFFICIAL_EMAIL` = your Chitkara email
+5. Click **Deploy**
+6. Copy the public URL
 
 ## API Response Format
 
