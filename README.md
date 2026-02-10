@@ -21,7 +21,7 @@ Returns server health status.
 ## Tech Stack
 - **Runtime:** Node.js
 - **Framework:** Express.js
-- **AI:** Google Gemini (gemini-2.0-flash)
+- **AI:** Groq (Llama 3.3 70B)
 - **Security:** Helmet, CORS, Rate Limiting
 
 ## Local Development
@@ -31,7 +31,7 @@ Returns server health status.
 npm install
 
 # Create .env file with your keys
-# GEMINI_API_KEY=your_key_here
+# GROQ_API_KEY=your_key_here
 # OFFICIAL_EMAIL=your_email@chitkara.edu.in
 
 # Start server
@@ -49,7 +49,7 @@ npm run dev
 4. Set:
    - **Build Command:** `npm install`
    - **Start Command:** `npm start`
-5. Add environment variables: `GEMINI_API_KEY`, `OFFICIAL_EMAIL`
+5. Add environment variables: `GROQ_API_KEY`, `OFFICIAL_EMAIL`
 6. Deploy and copy the public URL
 
 ## API Response Format
